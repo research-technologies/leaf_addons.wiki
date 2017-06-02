@@ -23,7 +23,7 @@ The attributes that will be returned with the authentication response will depen
 
 There are some common attributes pre-defined in attributes-map.xml. Others will need to be added.
 
-# Step Two: Make Shibboleth and Rails Play
+# Step Two: Make Shibboleth and Rails Play Nice
 
 via https://github.com/toyokazu/omniauth-shibboleth
 
@@ -38,6 +38,8 @@ app/models/user.rb
 app/controllers/omniauthcallbacks_controller.rb
 config/routes.rb
 app/views/_user_util_links.html.erb
+
+add a migration
 
 Also useful:
  
