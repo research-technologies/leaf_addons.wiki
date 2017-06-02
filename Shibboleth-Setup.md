@@ -23,7 +23,7 @@ The attributes that will be returned with the authentication response will depen
 
 There are some common attributes pre-defined in attributes-map.xml. Others will need to be added.
 
-# Step Two: Make Shibboleth and Rails Play Nice
+# Step Two: Make Shibboleth and Hyrax Play Nice
 
 via https://github.com/toyokazu/omniauth-shibboleth
 
@@ -33,16 +33,32 @@ Add to Gemfile
 
 configure omniauth in config/intializers/devise.rb
 
+```stuff```
 edit 
 app/models/user.rb
+
+```stuff```
+
 app/controllers/omniauthcallbacks_controller.rb
+
+```stuff```
+
 config/routes.rb
+
+```stuff```
+
 app/views/_user_util_links.html.erb
 
+```stuff```
+
 add a migration
+
+```stuff```
 
 Also useful:
  
 * http://www.jeesty.com/shibboleth
 * https://code.tutsplus.com/articles/how-to-use-omniauth-to-authenticate-your-users--net-22094
 * https://www.codementor.io/anaumov/rails-omniauth-with-devise--github-example-du107rmn7
+
+?Hyku - pointing to multiple IdPs? for multi-tenancy
