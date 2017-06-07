@@ -66,8 +66,8 @@ For example, to process an eprints field called 'abstract' and add it to a hyku 
 
 **_Note:_**
 * The property MUST be available to the specified model in Hyku
-* This only works on field at the top level of the eprints
-* This method can be more complex, eg. see 'creator'
+* This only works on fields at the top level of the eprints
+* The method can be more complex, eg. see 'creator'
 * Any fields that should not be processed at all should be added to the 'ignored' method in lib/importer/eprints/json_mapper.rb
 * Any field that will be processed via a different method should be added to the 'special' method
 
