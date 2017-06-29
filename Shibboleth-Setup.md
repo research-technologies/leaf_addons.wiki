@@ -91,11 +91,14 @@ The attributes that will be returned with the authentication response will depen
 
 There are some common attributes pre-defined in attributes-map.xml. Others will need to be added.
 
-**Note:** In this basic setup, I have not yet configuration any attributes.
+**Note:** In this basic setup, no configuration of attributes in attribute-map.xml has been done.
 
-### A Note about the UK Federation
+### A Note about setting up with a real IdP
 
-Will need configuring!
+Further setup will be required to authenticate with a 'proper' shibboleth IdP. For the UK this will involve two things:
+
+1. Speaking to the IdP provider at the institution to authenticate against and agreeing what attributes will be exposed to the application
+2. Setting up the UK Federation metadata
 
 ## Step Two: Make Shibboleth and Hyku work together
 
