@@ -10,6 +10,10 @@ via https://github.com/Aethylred/puppet-shibboleth
 
 this installs shib and runs shibd (the shibboleth daemon) - this latter can take a while to startup as it reads the very long federation config twice (test and startup)
 
+## Manual setup
+
+
+
 ## Test it with testshib.org
 
 
@@ -34,7 +38,7 @@ Add to Gemfile
 configure omniauth in config/intializers/devise.rb
 
 ```stuff```
-edit 
+edit
 app/models/user.rb
 
 ```stuff```
@@ -54,6 +58,11 @@ app/views/_user_util_links.html.erb
 add a migration
 
 ```stuff```
+
+Current Issues in Hyku:
+
+- Application logout destroy the session but does not log the user out of shibboleth (it can't); needs a more appropriate message on logout
+- Successful login returns the user to the dashboard, but via a POST rather than a GET request
 
 Also useful:
  
