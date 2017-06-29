@@ -50,16 +50,16 @@ If a field isn't supported an error message will print on the screen as it runs.
 
 To add support for a new field, add a method into lib/importer/eprints/json_mapper.rb
 
-For example, to process an eprints field called 'abstract' and add it to a hyku property called 'hyku_abstract'.
+For example, to process an eprints field called 'lovely_field' and add it to a hyku property called 'lovely_field'.
 
 ```
-    # Add abstract to attributes
+    # Add lovely_field to attributes
     #
     # @param val [String] the value
     # @param attributes [Hash] hash of attributes to update
     # @return [Hash] attributes
-    def abstract(val, attributes)
-      attributes[:hyku_abstract] = [val]
+    def lovely_field(val, attributes)
+      attributes[:lovely_field] = [val]
       attributes
     end
 ```
