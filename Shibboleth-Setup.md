@@ -38,7 +38,8 @@ Add to Gemfile
 configure omniauth in config/intializers/devise.rb
 
 ```stuff```
-edit
+
+edit 
 app/models/user.rb
 
 ```stuff```
