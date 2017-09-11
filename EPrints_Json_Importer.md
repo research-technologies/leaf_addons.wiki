@@ -36,7 +36,6 @@ lib/importer/eprints
 This fork of Hyku has been enhanced with three new models:
 
 * PublishedWork
-* Book
 * ConferenceItem
 
 Currently the script will fail if the eprint['type'] does not match these.
