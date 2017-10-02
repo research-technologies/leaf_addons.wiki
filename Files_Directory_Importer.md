@@ -4,7 +4,7 @@ This is a simple importer for directories of files:
 
 ```
 git clone http://github.com/ULCC/dart_hyku
-git checkout kfpub_shib
+[git checkout kfdemo] - very WIP!
 
 <setup the appliation as per the Hyku README> 
 ```
