@@ -4,9 +4,9 @@ There is a WIP eprints json importer in this fork and branch of Hyku:
 
 ```
 git clone http://github.com/ULCC/dart_hyku
-git checkout kfpub
+[git checkout kfdemo] - this is very WIP!
 
-<setup the appliation as per the Hyku README> 
+<setup the application as per the Hyku README> 
 ```
 
 Run:
@@ -19,7 +19,7 @@ For example:
 
 ## What the script does
 
-* Reads through the json and builds an object of a particular type
+* Reads through the eprints json and builds an object of a particular type
 * Downloads the attached files and adds them to the object either as FileSets, or as Files within Filesets
 
 ## The Code
