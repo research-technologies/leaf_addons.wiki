@@ -33,12 +33,10 @@ lib/importer/eprints
 
 ### Supported Models
 
-This fork of Hyku has been enhanced with three new models:
+This fork of Hyku has been enhanced with two new models:
 
 * PublishedWork
 * ConferenceItem
-
-Currently the script will fail if the eprint['type'] does not match these.
 
 Extend these by either adding a new model, or mapping the type to an existing model in the 'find_model' method of 
 lib/importer/eprints/json_parser.rb
