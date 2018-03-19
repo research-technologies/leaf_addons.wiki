@@ -2,11 +2,10 @@
 
 This is a simple importer for directories of files:
 
-```
-git clone http://github.com/ULCC/dart_hyku
-[git checkout kfdemo] - very WIP!
+Add to a Hyrax or Hyku repository with:
 
-<setup the appliation as per the Hyku README> 
+```
+rails g hyku_leaf:importers -f
 ```
 
 Run:
@@ -78,7 +77,7 @@ bin/import_files_to_existing_objects localhost csv_file files_directory 2
 
 CSV:
 ```
-12345,directory_for_12345
+12345,directory_for_12345\
 ```
 
 Directory to ingest - all files in these directories are ingested to the object:
@@ -87,6 +86,10 @@ files_directory\directory_for_12345\01\
 files_directory\directory_for_12345\02\
 files_directory\directory_for_12345\03\
 ```
+
+## Files Order
+
+When ingesting from a directory rather than individual files (ie. the depth is greater than 0), the files will be sorted alphabetically for ingest. Therefore, if order matters, make sure the directory contents are in the correct order when sorted alphabetically.
 
 ## The Code
 
