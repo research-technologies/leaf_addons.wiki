@@ -1,1 +1,1 @@
-Welcome to the hyku_leaf wiki!
+Welcome to the leaf_addons wiki!
