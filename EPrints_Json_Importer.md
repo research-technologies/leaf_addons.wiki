@@ -1,13 +1,13 @@
 # EPrints JSON Importer
 
-There is a WIP eprints json importer in this fork and branch of Hyku:
+Add the gem
 
 ```
-git clone http://github.com/ULCC/dart_hyku
-[git checkout kfdemo] - this is very WIP!
-
-<setup the application as per the Hyku README> 
+gem 'leaf_addons', :git => 'git://github.com/leaf-research-technologies/leaf_addons.git'
 ```
+Run `bundle install`
+
+Run the importers generator 'rails g leaf_addons:importers'
 
 Run:
 
