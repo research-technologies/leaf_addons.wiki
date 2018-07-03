@@ -30,22 +30,22 @@ The importer code can be found here:
 lib/importer/eprints
 ```
 
-
 ### Supported Models
 
-This fork of Hyku has been enhanced with two new models:
+From DogBiscuits:
 
 * PublishedWork
 * ConferenceItem
+* JournalArticle
 
-Extend these by either adding a new model, or mapping the type to an existing model in the 'find_model' method of 
-lib/importer/eprints/json_parser.rb
+To use different models, make sure there is a Factory and override the 'find_model' method in 
+lib/importer/eprints/json_attributes_override.rb
 
 ### Supported Fields
 
 If a field isn't supported an error message will print on the screen as it runs.
 
-To add support for a new field, add a method into lib/importer/eprints/json_mapper.rb
+To add support for a new field, add a method into lib/importer/eprints/json_attributes.rb (core code) or in the local application, into lib/importer/eprints/json_attributes_overrides.rb
 
 For example, to process an eprints field called 'lovely_field' and add it to a hyku property called 'lovely_field'.
 
@@ -65,7 +65,7 @@ For example, to process an eprints field called 'lovely_field' and add it to a h
 * The property MUST be available to the specified model in Hyku
 * This only works on fields at the top level of the eprints
 * The method can be more complex, eg. see 'creator'
-* Any fields that should not be processed at all should be added to the 'ignored' method in lib/importer/eprints/json_mapper.rb
+* Any fields that should not be processed at all should be added to the 'ignored' method in lib/importer/eprints/json_attributes.rb (or the local _overrides.rb file)
 * Any field that will be processed via a different method should be added to the 'special' method
 
 ### Files
@@ -83,11 +83,3 @@ and no other relations have been added to the code.
 
 **_Note:_**
 * This assumes that files are web downloadable without restriction
-
-### Special Behaviour
-
-This script has been written for a specific eprints repository and the code contains some special rules for processing 
-the data of that repository. These are marked KFSPECIFIC in the code.
-
-In the long term, I plan to remove these specific behaviours into a fork and make the main body of the code more general
-purpose.
