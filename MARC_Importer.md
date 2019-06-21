@@ -1,4 +1,4 @@
-# EPrints JSON Importer
+# MARC Importer
 
 Add the gem
 
