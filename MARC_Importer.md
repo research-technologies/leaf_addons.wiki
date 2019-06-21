@@ -15,7 +15,7 @@ Run:
 
 For example:
 
-```bin/import_from_eprints_json localhost my_marc_data.utf8```
+```bin/import_from_marc localhost my_marc_data.utf8```
 
 ## What the script does
 
